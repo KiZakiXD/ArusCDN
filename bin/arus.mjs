@@ -13,7 +13,7 @@ if (command === 'serve') {
   server.listen(port, host, () => {
     console.log('');
     console.log('  ArusCDN — self-hosted file CDN');
-    console.log('  by @kizakixd · github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd');
+    console.log('  maintained by @kizakixd');
     console.log(`  Panel : http://${host}:${port}/`);
     console.log(`  Files : http://${host}:${port}/f/<id>/<name>`);
     if (auth.openDevMode) {
