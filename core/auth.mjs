@@ -1,10 +1,10 @@
-/* Arus — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
+/* ArusCDN — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
 // API keys with scopes.
 //
 // ARUS_KEYS="panel:some-long-secret:admin,bot:another-secret:upload"
 // Scopes: "upload" may upload and read metadata, "admin" may also
 // delete, rename, sign links, and read private files. With no keys
-// configured Arus runs in open dev mode and says so loudly.
+// configured ArusCDN runs in open dev mode and says so loudly.
 
 import { createHash, timingSafeEqual } from 'node:crypto';
 

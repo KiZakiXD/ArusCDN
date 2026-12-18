@@ -1,4 +1,4 @@
-/* Arus — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
+/* ArusCDN — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
 // Edge server: upload API, file delivery, and the panel.
 //
 // Delivery is the hot path, so it is plain streams with ETag,
@@ -181,7 +181,7 @@ export async function createArus(options = {}) {
         return res.end(body);
       }
       if (path === '/api/health') {
-        return sendJson(res, 200, { app: 'arus', version: '1.0.0', ...store.stats() });
+        return sendJson(res, 200, { app: 'aruscdn', version: '1.0.0', ...store.stats() });
       }
       if (path === '/api/stats') {
         if (!auth.require(req, 'upload')) return sendJson(res, 401, { error: 'unauthorized' });

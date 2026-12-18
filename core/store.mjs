@@ -1,4 +1,4 @@
-/* Arus — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
+/* ArusCDN — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
 // Content-addressed blob store.
 //
 // Files are stored once by their SHA-256 hash, so uploading the same

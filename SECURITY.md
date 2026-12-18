@@ -1,6 +1,6 @@
 # Security
 
-- Set `ARUS_KEYS` before exposing Arus anywhere. Without keys it
+- Set `ARUS_KEYS` before exposing ArusCDN anywhere. Without keys it
   runs in open dev mode and warns at startup.
 - Use long random secrets, separate keys per client, and give bots
   the `upload` scope instead of `admin`.

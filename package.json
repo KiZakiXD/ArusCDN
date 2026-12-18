@@ -1,5 +1,5 @@
 {
-  "name": "arus",
+  "name": "aruscdn",
   "version": "1.0.0",
   "description": "Self-hosted file CDN with content-addressed storage, signed links and zero dependencies",
   "type": "module",

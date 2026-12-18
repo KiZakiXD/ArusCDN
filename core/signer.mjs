@@ -1,4 +1,4 @@
-/* Arus — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
+/* ArusCDN — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
 // HMAC-signed expiring links for private files.
 
 import { createHmac, timingSafeEqual } from 'node:crypto';

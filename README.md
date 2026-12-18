@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="brand/logo.svg" width="420" alt="Arus">
+<img src="brand/logo.svg" width="420" alt="ArusCDN">
 
 **Your files, flowing fast.**
 
 </div>
 
-Arus is a self-hosted file CDN with zero dependencies. Upload a
+ArusCDN is a self-hosted file CDN with zero dependencies. Upload a
 file, get a stable link, serve it with proper caching, ranges, and
 access control — from one Node process and a folder on disk.
 
@@ -15,8 +15,8 @@ access control — from one Node process and a folder on disk.
 Node 20+ is the only requirement.
 
 ```bash
-git clone https://github.com/KiZakiXD/Arus.git
-cd Arus
+git clone https://github.com/KiZakiXD/ArusCDN.git
+cd ArusCDN
 ARUS_KEYS="panel:change-this-long-secret:admin" npm start
 ```
 

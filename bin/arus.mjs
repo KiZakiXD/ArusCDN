@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Arus — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
+/* ArusCDN — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
 import { createArus } from '../edge/server.mjs';
 import { Store } from '../core/store.mjs';
 
@@ -12,7 +12,7 @@ if (command === 'serve') {
   const { server, auth } = await createArus({ dataDir });
   server.listen(port, host, () => {
     console.log('');
-    console.log('  Arus — self-hosted file CDN');
+    console.log('  ArusCDN — self-hosted file CDN');
     console.log('  by @kizakixd · github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd');
     console.log(`  Panel : http://${host}:${port}/`);
     console.log(`  Files : http://${host}:${port}/f/<id>/<name>`);

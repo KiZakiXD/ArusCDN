@@ -1,4 +1,4 @@
-# How Arus is put together
+# How ArusCDN is put together
 
 ```text
 upload -> hash while streaming -> blob stored once by SHA-256
@@ -15,4 +15,4 @@ private  -> same path, but needs an HMAC signed link or admin key
 - `spec/` — node:test suite.
 
 The index is a single JSON file written atomically; blobs are
-plain files. Backing up Arus means copying the data directory.
+plain files. Backing up ArusCDN means copying the data directory.
