@@ -1,0 +1,37 @@
+<!-- Arus — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arus</title>
+<link rel="stylesheet" href="/panel.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">A</span> Arus</div>
+  <p>Your files, flowing fast. Content-addressed, deduped, cache-ready.</p>
+</header>
+<main>
+  <section class="card">
+    <div class="row">
+      <label>API key <input id="key" type="password" placeholder="only if the server requires one"></label>
+      <label class="check"><input id="private" type="checkbox"> Private upload</label>
+    </div>
+    <div id="drop">Drop files here, or <label class="pick">pick files
+      <input id="picker" type="file" multiple hidden></label></div>
+    <p id="status"></p>
+  </section>
+  <section class="card">
+    <div class="row">
+      <h2>Files</h2>
+      <input id="search" placeholder="Search by name">
+      <span id="stats"></span>
+    </div>
+    <ul id="files"></ul>
+  </section>
+</main>
+<footer>Arus — by @kizakixd · github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd</footer>
+<script src="/panel.js"></script>
+</body>
+</html>

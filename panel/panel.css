@@ -1,0 +1,36 @@
+/* Arus — by @kizakixd (github.com/KiZakiXD · instagram @iamkizakixd · telegram @kizakixd) */
+:root { color-scheme: dark; --bg:#0c0d10; --card:#15171c; --line:#262a33;
+  --text:#e8eaf0; --muted:#9aa3b2; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text);
+  font:15px/1.55 system-ui, sans-serif; }
+header, main, footer { max-width:880px; margin:auto; padding:0 20px; }
+header { padding-top:28px; }
+.brand { font-size:30px; font-weight:800; }
+.mark { display:inline-grid; place-items:center; width:34px; height:34px;
+  background:#fff; color:#000; border-radius:9px; margin-right:6px; }
+header p, footer, #stats, small { color:var(--muted); }
+main { display:grid; gap:16px; padding-top:12px; padding-bottom:24px; }
+.card { background:var(--card); border:1px solid var(--line);
+  border-radius:14px; padding:18px; }
+.row { display:flex; gap:14px; align-items:end; flex-wrap:wrap; }
+.row h2 { margin:0; flex:1; }
+label { display:grid; gap:4px; font-size:13px; color:var(--muted); }
+label.check { display:flex; gap:8px; align-items:center; color:var(--text);
+  padding-bottom:9px; }
+input { background:#0c0d10; color:var(--text); border:1px solid var(--line);
+  border-radius:8px; padding:9px 11px; }
+#drop { margin-top:14px; border:1.5px dashed var(--line); border-radius:12px;
+  padding:34px 16px; text-align:center; color:var(--muted); }
+#drop.over { border-color:#fff; color:var(--text); }
+.pick { color:var(--text); text-decoration:underline; cursor:pointer;
+  display:inline; font-size:15px; }
+ul { list-style:none; margin:14px 0 0; padding:0; display:grid; gap:8px; }
+li { border:1px solid var(--line); border-radius:10px; padding:10px 12px;
+  display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+li .grow { flex:1; min-width:180px; word-break:break-all; }
+button { background:#fff; color:#000; border:0; border-radius:8px;
+  padding:6px 12px; font-weight:700; cursor:pointer; }
+button.ghost { background:transparent; color:var(--text);
+  border:1px solid var(--line); font-weight:500; }
+footer { padding-bottom:36px; font-size:13px; }

@@ -1,0 +1,14 @@
+{
+  "name": "arus",
+  "version": "1.0.0",
+  "description": "Self-hosted file CDN with content-addressed storage, signed links and zero dependencies",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node bin/arus.mjs serve",
+    "test": "node --test spec/*.spec.mjs",
+    "check": "node --check bin/arus.mjs && node --check edge/server.mjs && node --check panel/panel.js && node --test spec/*.spec.mjs"
+  },
+  "license": "MIT"
+}
